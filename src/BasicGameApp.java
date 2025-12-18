@@ -182,16 +182,18 @@ public class BasicGameApp implements Runnable {
 
             g.drawImage(backgroundPic,0,0,WIDTH, HEIGHT, null);
                 //draw the image of the astronaut
+            if (astro.isAlive == true) {
                 g.drawImage(astroPic, astro.xpos, astro.ypos, astro.width, astro.height, null);
+            }
+            if (astro2.isAlive == true) {
                 g.drawImage(astroPic, astro2.xpos, astro2.ypos, astro2.width, astro2.height, null);
+            }
             g.setColor(Color.GREEN);
             g.drawImage(astroidPic, astroid1.xpos, astroid1.ypos, astroid1.width, astroid1.height, null);
             g.drawImage(astroidPic, astroid2.xpos, astroid2.ypos, astroid2.width, astroid2.height, null);
             g.fillRect(100, 300, 200, 200);
             g.drawRect(astro.hitbox.x,astro.hitbox.y,astro.hitbox.width,astro.hitbox.height);
-            if(astro2.isAlive == true) {
                 g.drawRect(astro2.hitbox.x, astro2.hitbox.y, astro2.hitbox.width, astro2.hitbox.height);
-            }
             g.fillRect(astroid1.hitbox.x,astroid1.hitbox.y,astroid1.hitbox.width,astroid1.hitbox.height);
             g.fillRect(astroid2.hitbox.x,astroid2.hitbox.y,astroid2.hitbox.width,astroid2.hitbox.height);
             g.dispose();
